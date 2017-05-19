@@ -1,6 +1,6 @@
 # Notebooks for spark-scala
 
-## scala-notebook
+## spark-notebook
 
 Source and Download: https://github.com/spark-notebook/spark-notebook 
 
