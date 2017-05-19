@@ -1,3 +1,21 @@
 Here are some usefult links related to diverse parts of the developements : 
-* 
+
+* repo of the source code (from the book): https://github.com/sryza/aas
+* wikidumps available for download: 
+    - https://dumps.wikimedia.org/enwiki/20170120/
+    - http://wikipedia.c3sl.ufpr.br/enwiki/20170501/
+
+__Doc__
+
+* LDA with MLLIB: 
+    - https://spark.apache.org/docs/2.1.0/mllib-clustering.html#latent-dirichlet-allocation-lda
+    - https://gist.github.com/jkbradley/ab8ae22a8282b2c8ce33
+* LDA with ML:
+    - https://spark.apache.org/docs/2.1.0/ml-clustering.html#latent-dirichlet-allocation-lda
+
+__Articles__
+
+* [How-to: Tune Your Apache Spark Jobs](http://blog.cloudera.com/blog/2015/03/how-to-tune-your-apache-spark-jobs-part-2/), useful to run on the daplab
+* [LDA on Databricks 1](https://s3.amazonaws.com/sparksummit-share/ml-ams-1.0.1/wiki-lda/scala/wiki-lda_answers.html), [LDA on Databricks 2](http://lamastex.org/courses/ScalableDataScience/2016/S1/week7/14_ProbabilisticTopicModels/025_LDA_20NewsGroupsSmall.html)
+
 
