@@ -17,5 +17,5 @@ __Articles__
 
 * [How-to: Tune Your Apache Spark Jobs](http://blog.cloudera.com/blog/2015/03/how-to-tune-your-apache-spark-jobs-part-2/), useful to run on the daplab
 * [LDA on Databricks 1](https://s3.amazonaws.com/sparksummit-share/ml-ams-1.0.1/wiki-lda/scala/wiki-lda_answers.html), [LDA on Databricks 2](http://lamastex.org/courses/ScalableDataScience/2016/S1/week7/14_ProbabilisticTopicModels/025_LDA_20NewsGroupsSmall.html)
-
+* [Extracting Topics from Tweets and Webpages for the IDEAL Project](https://vtechworks.lib.vt.edu/bitstream/handle/10919/70933/FinalReport-TopicAnalysis.docx?sequence=8&isAllowed=y) Word document, report on using LDA for tweet clustering. 
 
