@@ -21,4 +21,5 @@ __Articles__
 * [Laymans explanation of topic modeling with LDA](https://algobeans.com/2015/06/21/laymans-explanation-of-topic-modeling-with-lda-2/), very simple explanation, good vulgarisation !
 * [Introduction to Latent Dirichlet Allocation](http://blog.echen.me/2011/08/22/introduction-to-latent-dirichlet-allocation/)
 * [Quora: why does LDA work ?](https://www.quora.com/Why-does-LDA-work)
+* [Spark – LDA : A Complete example of clustering algorithm for topic discovery](https://blog.knoldus.com/2016/10/08/spark-lda-clustering/)
 
