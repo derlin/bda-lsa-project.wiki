@@ -4,7 +4,7 @@ Here are some usefult links related to diverse parts of the developements :
 * wikidumps available for download: 
     - https://dumps.wikimedia.org/enwiki/20170120/
     - http://wikipedia.c3sl.ufpr.br/enwiki/20170501/
-
+* spark-corenlp: https://github.com/databricks/spark-corenlp
 __Doc__
 
 * LDA with MLLIB: 
