@@ -36,3 +36,11 @@ Creating the jar: `sbt assembly`
 You can increase the heap size for sbt with:
 
     export JAVA_OPTS="-Xms256m -Xmx4g"
+
+### Extracting just a part of data
+
+from `docTexts: Dataset[(String,String)] = (title, content)`, we can use:
+
+    docTexts.randomSplit(Array(0.01, 0.99))(0) // split into two datasets 
+    docTexts.sample(false, 0.001, 234) // sample a fraction of rows, using a random seed
+    docTexts.limit(100) // get the 100 first documents, in alphabetic order ... not the best one
