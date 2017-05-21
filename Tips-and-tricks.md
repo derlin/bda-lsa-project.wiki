@@ -1,6 +1,6 @@
 # Tips and Tricks
 
-### Set master in sparkContext
+### Spark: et master in sparkContext
 
 For setting the master, there are 4 precedence level (1 to 4 , 1 being the highest priority):
 
@@ -16,3 +16,17 @@ So it is very important _not to hardcode the master_ in the code with:
 The problem is, when running inside the JVM, we will get an error "master not set". To overcome it, use the following JVM option:
 
     -Dspark.master="local[*]"
+
+
+### SBT assembly 
+
+To create fat jars using SBT, one can use the `sbt-assembly` plugin. Simply create a `assembly.sbt` file under the `project` folder with the following content:
+
+    addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "0.14.4")
+
+Useful properties in the `build.sbt`:
+
+     mainClass in Compile := Some("bda.lsa.preprocessing.XmlToParquetWriter") // set main class
+     unmanagedJars in Compile += file("lib/spark-corenlp-0.2.0-s_2.11.jar") // add jar "manually" to the final jar
+
+Creating the jar: `sbt assembly`
