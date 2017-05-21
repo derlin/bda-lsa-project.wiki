@@ -1,6 +1,6 @@
 # Tips and Tricks
 
-### Spark: et master in sparkContext
+### Spark: set master in sparkContext
 
 For setting the master, there are 4 precedence level (1 to 4 , 1 being the highest priority):
 
