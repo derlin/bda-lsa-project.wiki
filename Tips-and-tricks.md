@@ -30,3 +30,9 @@ Useful properties in the `build.sbt`:
      unmanagedJars in Compile += file("lib/spark-corenlp-0.2.0-s_2.11.jar") // add jar "manually" to the final jar
 
 Creating the jar: `sbt assembly`
+
+### SBT OutOfMemoryException : Java Heap Space
+
+You can increase the heap size for sbt with:
+
+    export JAVA_OPTS="-Xms256m -Xmx4g"
