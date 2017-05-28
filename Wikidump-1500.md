@@ -54,4 +54,15 @@ For the DF (document frequency), the number of words appearing in only one docum
 
 241 words appear more than 10 times in the corpus, but only in one document.
 
-__Summary__: most of the words don't appear more than once. All in all, it seems that a __vocabulary size of around 3'000__ is appropriate; it will select words appearing at least 50 times across more than 1 document (only 13 words with TF > 50 have a DF < 2).
+__Summary__: 
+
+most of the words don't appear more than once. All in all, it seems that a __vocabulary size of around 3'000__ is appropriate; it will select words appearing at least 50 times across more than 1 document (only 13 words with TF > 50 have a DF < 2).
+
+## docTermMatrix
+
+Now that we found an a-priori adequate size of vocabulary size, we can run `DocTermMatrixWriter`:
+
+        spark-submit --class bda.lsa.preprocessing.DocTermMatrixWriter \
+                target/scala-2.11/bda-project-lsa-assembly-1.0.jar  \
+                3000
+
