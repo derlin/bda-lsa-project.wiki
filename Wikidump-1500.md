@@ -6,7 +6,7 @@ To convert the XML into text, we ran our `XmlToParquetWriter`. Part b uses the S
 
 The creation of the TF-IDF (part c) if more tricky, since it assumes we know how many words we want in our dictionary (see `CountVectorizer.setVocabSize(numTerms)` method). So we first ran some analysis on our dataset.
 
-# Terms analysis
+### Terms analysis
 
 The scala script `spark-shell-scripts/preprocessing-analysis.scala` contains the code we used to grasp the content of our articles. The README in `src/main/scala/bda/lsa/preprocessing` explains some of the results.
 
@@ -58,11 +58,21 @@ __Summary__:
 
 most of the words don't appear more than once. All in all, it seems that a __vocabulary size of around 3'000__ is appropriate; it will select words appearing at least 50 times across more than 1 document (only 13 words with TF > 50 have a DF < 2).
 
-## docTermMatrix
+### docTermMatrix
 
 Now that we found an a-priori adequate size of vocabulary size, we can run `DocTermMatrixWriter`:
 
         spark-submit --class bda.lsa.preprocessing.DocTermMatrixWriter \
                 target/scala-2.11/bda-project-lsa-assembly-1.0.jar  \
                 3000
+
+# LSA
+
+Running SVD or LDA requires to specify at least the number of topics `k` to infere. Finding a good value is difficult.  Since our dataset is small (1520 articles), more than 100 topics seems inadequate.
+
+To find out the best `k`, we tried different values with SVD and compared the top results.
+
+### SVD with k = 100
+
+
 
