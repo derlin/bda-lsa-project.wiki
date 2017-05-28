@@ -12,13 +12,15 @@ The scala script `spark-shell-scripts/preprocessing-analysis.scala` contains the
 
 After tokenisation/lemmatisation/filtering, the whole corpus contains __70'638__ unique words. Some are redundants, for example `route` and `routes`, other are chinese or non-english words. The most frequent ones are:
 
-    use	8092
-    woman	7834
-    also	7352
-    one	6610
-    people	4942
+| term   | TF   | DF   |
+|--------|------|------|
+| use    | 8092 | 1094 |
+| woman  | 7834 | 391  |
+| also   | 7352 | 1310 |
+| one    | 6610 | 1098 |
+| people | 4942 | 821  |
 
-Most words are not frequent at all. The median is 2:
+Most words are not frequent at all. Concerning the TF (term frequencies) the median is 2:
 
 | stat   | value       |
 |--------|-------------|
@@ -30,11 +32,26 @@ Most words are not frequent at all. The median is 2:
 
 The next table is more expressive, showing that about half of the terms appear only once:
 
-|          | count  | percent |
+| TF       | count  | percent |
 |----------|--------|---------|
-| equals 1 | 34'584 | 49%     |
+| == 1     | 34'584 | 49%     |
 | > 10     | 11'141 | 16%     |
 | > 50     | 4'106  | 6%      |
 | > 100    | 2'476  | 4%      |
 | > 1000   | 221    | 0%      |
 
+
+For the DF (document frequency), the number of words appearing in only one document is a bit higher:
+
+| DF       | count  | percent |
+|----------|--------|---------|
+| == 1     | 41'559 | 59%     |
+| > 1      | 29'079 | 41%     |
+| > 10     | 8'189  | 12%     |
+| > 50     | 2'599  | 4%      |
+| > 100    | 1'427  | 2%      |
+| > 1000   | 4      | 0%      |
+
+241 words appear more than 10 times in the corpus, but only in one document.
+
+__Summary__: most of the words don't appear more than once. All in all, it seems that a __vocabulary size of around 3'000__ is appropriate; it will select words appearing at least 50 times across more than 1 document (only 13 words with TF > 50 have a DF < 2).
