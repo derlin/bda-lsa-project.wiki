@@ -66,4 +66,4 @@ To get smaller ids, one can use `zipWithUniqueId`, but unfortunately it is defin
 
 More ways are presented in [this articles](https://hadoopist.wordpress.com/2016/05/24/generate-unique-ids-for-each-rows-in-a-spark-dataframe/).
 
-For comparison, we ran the two methods over a dataframe of 5371159 rows on the daplab (we used the `docTexts` dataframe for the full wikipedia set). The `monotically_increasing_id` took _1.0 min_, the `zipWithUniqueId` took _1.8 min_. So it is about a x2 factor (even though less than 2 minutes is acceptable ^^).
+For comparison, we ran the two methods over a dataframe of 5371159 rows on the daplab (we used the `docTexts` dataframe for the full wikipedia set). The `monotically_increasing_id` took __1.0 min__, the `zipWithUniqueId` took __1.8 min__. So it is about a x2 factor (even though less than 2 minutes is acceptable ^^).
