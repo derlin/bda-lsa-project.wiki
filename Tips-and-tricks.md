@@ -44,3 +44,24 @@ from `docTexts: Dataset[(String,String)] = (title, content)`, we can use:
     docTexts.randomSplit(Array(0.01, 0.99))(0) // split into two datasets 
     docTexts.sample(false, 0.001, 234) // sample a fraction of rows, using a random seed
     docTexts.limit(100) // get the 100 first documents, in alphabetic order ... not the best one
+
+
+### Adding id to dataframe rows
+
+The first and cleaner way is to use:
+
+    import org.apache.spark.sql.functions._
+    df.withColumn("id",monotonically_increasing_id)
+
+But be aware that the id will be very large: `8589934592, 8589934593, 8589934594, 8589934595, 8589934596, 8589934597, 8589934598, 8589934599, 8589934600, 8589934601, ...`
+
+To get smaller ids, one can use `zipWithUniqueId`, but unfortunately it is defined only for RDDs:
+
+      import org.apache.spark.sql.types.{StructType, StructField, LongType}
+      val schema = df.schema
+      val rowsWithId = df.rdd.zipWithUniqueId.map {
+        case (r: Row, id: Long) => Row.fromSeq(id +: r.toSeq)
+      }
+      spark.sqlContext.createDataFrame(rowsWithId, StructType(StructField("id", LongType, nullable = false) +: df.schema.fields))
+
+More ways are presented in [this articles](https://hadoopist.wordpress.com/2016/05/24/generate-unique-ids-for-each-rows-in-a-spark-dataframe/).
