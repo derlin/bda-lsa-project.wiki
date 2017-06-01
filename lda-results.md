@@ -90,5 +90,14 @@ top topics for term "mickey":
     504- championship, tournament, tour, win, open, 450.9374796177704
     957- plato, pluto, curtiss, raman, whitaker, 422.1355742816467
 
+Top topics for term "Batman":
+
+    460 - batman, woodward, général, comics, joker,155246.80856591873
+    79 - suit, batman, anime, gundam, cyclone,123800.0027488167
+    308 - superman, chinese, qing, lois, ethnic,4644.167085636017
+    161 - rowing, lego, julien, cox, judy,4210.495372757982
+    247 - cassie, walsall, joker, episode, gay,1140.2446390329778
+    436 - württemberg, castle, lex, luthor, century,470.9644377379244
+
 
 ## Results with maxIter = 50
