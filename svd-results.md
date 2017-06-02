@@ -1,3 +1,16 @@
+## Table of Contents
+
+- [Creating the model](#creating-the-model)
+- [Spark-shell Setup](#spark-shell-setup)
+- [Some results](#some-results)
+    + [The topics](#the-topics)
+    + [Some random queries](#some-random-queries)
+    + [What about Batman ?](#what-about-batman--)
+    + [And what about computers ?](#and-what-about-computers--)
+  * [About the execution times](#about-the-execution-times)
+  * [Notes and conclusion](#notes-and-conclusion)
+
+
 ## Creating the model
 
 We used the whole wikipedia dataset (57.5 GB, see [datasets](datasets)). 
