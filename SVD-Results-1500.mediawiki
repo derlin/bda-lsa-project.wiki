@@ -1,6 +1,6 @@
 {| class="wikitable"
 ! Term
-! Terms 250, K 200
+! Terms 250, K 100
 ! Terms 3000, K 200
 |-
 | 5 (social)
