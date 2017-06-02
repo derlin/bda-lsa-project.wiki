@@ -19,4 +19,4 @@ Results (Wikidump 1500)
 
 Theory and going further
 
- - [building a document recommendation system with LDA](LDA-doc-recommendations)
+ - [Building a document recommendation system with LDA](Building-a-document-recommendation-system-with-LDA)
