@@ -1,22 +1,3 @@
 Welcome to the bda-lsa-project wiki!
 
-## Content
-
-Documents, tools and notes
-
-  - [Useful links](Useful-links)
-  - [Notebooks and tools](Notebooks-and-tools)
-  - [Tips and tricks](Tips-and-tricks)
-  - [The importance of caching](The-importance-of-caching)
-
-Datasets and preprocessing
-  - [Datasets](Datasets)
-  - [Wikidump 1500](Wikidump-1500)
-
-Results (whole dataset)
-
-  - [SVD results](svd-results)
-  - [LDA results](lda-results)
-
-
 
