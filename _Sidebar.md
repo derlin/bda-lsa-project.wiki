@@ -16,3 +16,7 @@ Results (whole dataset)
 
 Results (Wikidump 1500)
   - [SVD results](svd-results-1500)
+
+Theory and going further
+
+ - [building a document recommendation system with LDA](LDA-doc-recommendations)
