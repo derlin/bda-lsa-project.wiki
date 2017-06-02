@@ -17,7 +17,7 @@ We ran the class `bda.lsa.svd.RunSVD` on the daplab, using spark 2.0.0. Here is 
       --master yarn --deploy-mode client 
       --num-executors 10 \
       --executor-memory 15g \
-      --driver-memory 20G  
+      --driver-memory 20G \
       bda-lsa-project.jar 1000
 
 It took __48 minutes__ to execute. The results were saved in HDFS (`/shared/wikipedia/docIds/svd-model`).
