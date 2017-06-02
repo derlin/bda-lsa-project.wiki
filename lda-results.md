@@ -1,3 +1,13 @@
+## Table of Contents
+
+- [Creating the model](#creating-the-model)
+- [Spark-shell Setup](#spark-shell-setup)
+- [Results with maxIter = 20](#results-with-maxiter---20)
+    + [The topics](#the-topics)
+    + [Random queries](#random-queries)
+- [Results with maxIter = 50](#results-with-maxiter---50)
+    + [The topics](#the-topics-1)
+
 ## Creating the model
 
 We used the whole wikipedia dataset (57.5 GB, see [datasets](datasets)). 
