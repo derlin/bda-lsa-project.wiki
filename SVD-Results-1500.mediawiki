@@ -3,7 +3,8 @@
 ! Terms 250, K 100
 ! Terms 3000, K 200
 |-
-| 5 (social)
+| ID:5
+Social
 | <pre>
 scala> q.printTopTermsForTerm(5)
 (social,0.9999999999999997),
@@ -55,7 +56,8 @@ scala> q printTopDocsForTerm 5
 (Interpersonal communication,71.1040505244021)
 </pre>
 |-
-| 1 (woman)
+| ID:1
+Woman
 | <pre>
 scala> q.printTopTermsForTerm(1)
 (woman,0.999999999999999),
@@ -107,7 +109,8 @@ scala> q printTopDocsForTerm 1
 (Women in medicine,256.2042156269203)
 </pre>
 |-
-| 10 (media)
+| ID:10
+Media
 | <pre>
 scala> q.printTopTermsForTerm(10)
 (media,1.0000000000000007),
@@ -159,7 +162,8 @@ scala> q printTopDocsForTerm 10
 (Transformation processes (media systems),111.85124600034716)
 </pre>
 |-
-| 99 (war)
+| ID:99
+War
 | <pre>
 scala> q.printTopTermsForTerm(99)
 (war,1.0000000000000007),
@@ -211,7 +215,8 @@ scala> q printTopDocsForTerm 99
 (Women in journalism,85.06869103245685)
 </pre>
 |-
-| 125 (argue)
+| ID:125
+Argue
 | <pre>
 scala> q.printTopTermsForTerm(125)
 (argue,1.0000000000000007),
@@ -263,7 +268,8 @@ scala> q printTopDocsForTerm 125
 (Rhetoric,24.489118110484608)
 </pre>
 |-
-| 225 (measure)
+| ID:225
+Measure
 | <pre>
 scala> q.printTopTermsForTerm(225)
 (measure,1.0000000000000004),
@@ -315,7 +321,8 @@ scala> q printTopDocsForTerm 225
 (Counter-terrorism,38.18192662231517)
 </pre>
 |-
-| 246 (art)
+| ID:246
+Art
 | <pre>
 scala> q.printTopTermsForTerm(246)
 (art,1.0000000000000002),
@@ -367,7 +374,8 @@ scala> q printTopDocsForTerm 246
 (Women Surrealists,24.996234935721873)
 </pre>
 |-
-| 250 (desire)
+| ID:250
+Desire
 | <pre>
 
 </pre>
