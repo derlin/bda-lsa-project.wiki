@@ -4,6 +4,7 @@ Documents, tools and notes
   - [Notebooks and tools](Notebooks-and-tools)
   - [Tips and tricks](Tips-and-tricks)
   - [The importance of caching](The-importance-of-caching)
+  - [Running on the Daplab](Running-on-the-Daplab)
 
 Datasets and preprocessing
   - [Datasets](Datasets)
