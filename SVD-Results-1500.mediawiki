@@ -1,0 +1,246 @@
+{| class="wikitable"
+! Term
+! Terms 250, K 200
+! Terms 3000, K 200
+|-
+| 5 (social)
+| <pre>
+
+</pre>
+| <pre>
+scala> q printTopTermsForTerm 5
+(social,1.0000000000000004), 
+(link,0.6592118352302887), 
+(support,0.5958434543188325), 
+(perceive,0.5916030373839755), 
+(explain,0.5717111440998782), 
+(construction,0.5703292421198248), 
+(socially,0.569539930943568), 
+(different,0.5628492905353911), 
+(examine,0.5620951962344216), 
+(provide,0.5526369268872637)
+
+scala> q printTopDocsForTerm 5
+(Social support,220.57723870791224),
+(Social network,141.90798411123995),
+(Rhetoric of social intervention model,119.69650057743038),
+(Development communication,112.596878636094),
+(Social undermining,111.02393462598218),
+(Social constructionism,90.14900464628366),
+(Corporate social responsibility,87.4341290979853),
+(Shyness,76.55782994075375),
+(Language and gender,72.8729081150279),
+(Interpersonal communication,71.1040505244021)
+</pre>
+|-
+| 1 (woman)
+| <pre>
+
+</pre>
+| <pre>
+scala> q printTopTermsForTerm 1
+(woman,1.0000000000000004), 
+(women,0.8387456550225124), 
+(man,0.6988158520559241), 
+(status,0.6916079856414156), 
+(female,0.6785353134117086), 
+(advancement,0.6189377520082979), 
+(discrimination,0.6156705432943554), 
+(household,0.6105686159279919), 
+(custom,0.5980878508186361), 
+(reform,0.5878086284724051)
+
+scala> q printTopDocsForTerm 1
+(Women's rights,657.3762837316925), 
+(EGM: prevention of violence against women and girls,578.4597078403903), 
+(Women in government,464.1918023314274), 
+(Women in the military by country,398.7280278310836), 
+(Matriarchy,370.0565804596143), 
+(Gender equality,327.53681432842444), 
+(Gender role,299.30301012075955), 
+(Women and the environment,292.23880337229673), 
+(Women in philosophy,272.1238876949383), 
+(Women in medicine,256.2042156269203)
+</pre>
+|-
+| 10 (media)
+| <pre>
+
+</pre>
+| <pre>
+scala> q printTopTermsForTerm 10
+(media,1.0000000000000004), 
+(literacy,0.6182267263545174), 
+(mass,0.5681402126961944), 
+(advertising,0.5639288404834154), 
+(education,0.5474626693248795), 
+(curriculum,0.5432959342779914), 
+(ecology,0.5137368580162257), 
+(outlet,0.5080121452359789), 
+(broadcasting,0.4961384624112105), 
+(analyze,0.494609224269556)
+
+scala> q printTopDocsForTerm 10
+(Media literacy,521.9378352689025), 
+(Transparency of media ownership in Europe,290.0395282138926), 
+(Media ecology,258.6088349738517), 
+(Media studies,213.73956019144535), 
+(Uses and gratifications theory,212.5844949281806), 
+(Comparing Media Systems,179.19389604775156), 
+(Mediated cross-border communication,128.28837143984714), 
+(Transparency of media ownership in Croatia,120.87089177516116), 
+(Study of global communication,115.90757478308156), 
+(Transformation processes (media systems),111.85124600034716)
+</pre>
+|-
+| 99 (war)
+| <pre>
+
+</pre>
+| <pre>
+scala> q printTopTermsForTerm 99
+(war,1.0), 
+(declare,0.6525626592699871), 
+(military,0.6142312821437097), 
+(enemy,0.6111688711255869), 
+(bush,0.6022168818648052), 
+(iraq,0.5958933281559254), 
+(force,0.5871793621024473), 
+(fight,0.5788657860020683), 
+(legitimate,0.5780431842642492), 
+(terror,0.5602984421107278)
+
+scala> q printTopDocsForTerm 99
+(Just war theory,402.0551761159728), 
+(War on Terror,291.0855572203089), 
+(Criticism of the War on Terror,168.37754156584452), 
+(Women in the military by country,133.5465697480795), 
+(The Spitting Image,113.54945912215628), 
+(Women in the military,107.93846539929889), 
+(Critical terrorism studies,96.4997634355129), 
+(Insurgency,96.17555029960354), 
+(Women in the military in Europe,93.87278213692765), 
+(Women in journalism,85.06869103245685)
+</pre>
+|-
+| 125 (argue)
+| <pre>
+
+</pre>
+| <pre>
+scala> q printTopTermsForTerm 125
+(argue,0.9999999999999993), 
+(view,0.7473843064203429), 
+(idea,0.7425277916668933), 
+(rather,0.7308127588106825), 
+(thus,0.6886594597996266), 
+(consider,0.6856368748657826), 
+(mean,0.6705119326497763), 
+(see,0.6621860314802187), 
+(could,0.6572529584067572), 
+(example,0.6569903334862905)
+
+scala> q printTopDocsForTerm 125
+(Human rights,41.7591115910095), 
+(Conscience,36.45999303912701), 
+(Queer theory,33.702031731395174), 
+(Women in philosophy,33.53194178213224), 
+(Free will,32.2466663016473), 
+(Matriarchy,29.57132377062989), 
+(Philosophical progress,26.9200445309141), 
+(Women's rights,26.0618955076296), 
+(Social alienation,25.77420279193861), 
+(Rhetoric,24.489118110484608)
+</pre>
+|-
+| 225 (measure)
+| <pre>
+
+</pre>
+| <pre>
+scala> q printTopTermsForTerm 225
+(measure,1.0000000000000002), 
+(measurement,0.6416604794981136), 
+(index,0.6260502986864999), 
+(level,0.5850244724040882), 
+(related,0.535702847710402), 
+(leisure,0.5349937279532042), 
+(base,0.5144695253699004), 
+(average,0.5096216939191565), 
+(higher,0.5051516604005094), 
+(correlate,0.5004813184231802)
+
+scala> q printTopDocsForTerm 225
+(Happiness economics,71.09128090154015),
+(Empathy,63.63239804663308),
+(Salsa music,63.477350413404466),
+(Cephalopod size,61.03033294491303),
+(Cluster analysis,53.121556093366436),
+(EGM: prevention of violence against women and girls,49.920311589798075),
+(Happiness,47.55078036251198),
+(Subjective well-being,47.27940101436491),
+(Special measures for gender equality in the United Nations,45.56032431138727),
+(Counter-terrorism,38.18192662231517)
+
+</pre>
+|-
+| 246 (art)
+| <pre>
+
+</pre>
+| <pre>
+scala> q printTopTermsForTerm 246
+(art,1.0000000000000007),
+(painting,0.8404587416073487),
+(museum,0.8387163433860115),
+(artist,0.7432636563012613),
+(maria,0.7394645949339964),
+(workshop,0.7010914982244215),
+(exhibition,0.6889560974952309),
+(academy,0.6861455984111808),
+(judith,0.6827530193861151),
+(renaissance,0.6710052626975147)
+
+scala> q printTopDocsForTerm 246
+(Women artists,266.3217068102062),
+(Rhetoric,138.84314693669006),
+(Art and emotion,120.05732937322163),
+(Minimalism,83.9558086717755),
+(Women in photography,42.20495946496302),
+(Suffering,36.7002315766722),
+(Women in architecture,34.44711598539587),
+(Media literacy,33.45660649808801),
+(Visual rhetoric,29.420242424857406),
+(Women Surrealists,24.996234935721873)
+</pre>
+|-
+| 250 (desire)
+| <pre>
+
+</pre>
+| <pre>
+scala> q printTopTermsForTerm 250
+(desire,1.0),
+(want,0.6291537561282069),
+(passion,0.5525776128598279),
+(sense,0.5337920328496416),
+(thing,0.5327497445668614),
+(affection,0.5132081943786125),
+(absence,0.49455918501717366),
+(mind,0.49061730874806886),
+(therefore,0.48811211738281246),
+(one,0.48788961186357926)
+
+scala> q printTopDocsForTerm 250
+(Relational dialectics,83.8808242906429),
+(Lust,79.44117304298368),
+(Free will,71.18887459076251),
+(Desire,62.268522101874034),
+(Good and evil,51.811621845414),
+(Curiosity,51.69312768568943),
+(Intentional stance,51.5470133452199),
+(Romance (love),45.08814354181035),
+(Anger,36.700761843890255),
+(Love,31.77210797683474)
+</pre>
+|}
