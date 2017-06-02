@@ -13,3 +13,6 @@ Results (whole dataset)
 
   - [SVD results](svd-results)
   - [LDA results](lda-results)
+
+Results (Wikidump 1500)
+  - [SVD results](svd-results-1500)
