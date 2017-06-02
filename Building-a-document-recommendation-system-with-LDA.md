@@ -41,3 +41,12 @@ Computing the cosine similarity should thus be easy. Nonetheless, we didn't have
 - the size of the corpus: more than 4 mio documents, so the result would be a 16 mio rows matrix...
 - we want the rows similarities, not the column similarities. Transforming the RDD into a matrix is trivial, but transposing it is not: we might loose the `docIds` informations
 - spark has many `Matrix` classes, each of them with different methods and behavior. Finding the proper one to use at a given moment and convertion between them makes it all complicated...
+
+
+## Resources
+
+- [LDA-based Personalized Document Recommendation](https://pdfs.semanticscholar.org/d684/18d15d049c36af6f397a7c3a1c288882b8a7.pdf)
+- [IndexRowMatrix#columnSimilarities()](https://spark.apache.org/docs/2.0.2/api/java/org/apache/spark/mllib/linalg/distributed/IndexedRowMatrix.html#columnSimilarities())
+- [Efficient similarity algorithm now in Apache Spark, thanks to Twitter](https://databricks.com/blog/2014/10/20/efficient-similarity-algorithm-now-in-spark-twitter.html)
+- [Measuring Document Similarity](https://stats.stackexchange.com/questions/2476/measuring-document-similarity)
+- [transposeRowMatrix - stackoverflow](https://stackoverflow.com/questions/30556478/matrix-transpose-on-rowmatrix-in-spark)
