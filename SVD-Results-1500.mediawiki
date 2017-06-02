@@ -5,7 +5,29 @@
 |-
 | 5 (social)
 | <pre>
+scala> q.printTopTermsForTerm(5)
+(social,0.9999999999999997),
+(link,0.7000038812246169),
+(provide,0.5648910374836649),
+(different,0.5469903095318416),
+(way,0.5415754280209791),
+(important,0.5383047279787997),
+(likely,0.536325085398604),
+(support,0.5297277708151004),
+(develop,0.5290482107874885),
+(rather,0.5208008258182747)
 
+scala> q.printTopDocsForTerm(5)
+(Social support,206.26812607556266),
+(Social constructionism,150.0474563801715),
+(Social network,142.93925599719813),
+(Rhetoric of social intervention model,113.88203772668118),
+(Development communication,112.10778180538355),
+(Documentality,107.91891063323229),
+(Social undermining,104.31232471026316),
+(Corporate social responsibility,86.07934383871198),
+(Social media mining,81.7793371916893),
+(Language and gender,77.4301074050281)
 </pre>
 | <pre>
 scala> q printTopTermsForTerm 5
@@ -35,7 +57,29 @@ scala> q printTopDocsForTerm 5
 |-
 | 1 (woman)
 | <pre>
+scala> q.printTopTermsForTerm(1)
+(woman,0.999999999999999),
+(man,0.6752679352211063),
+(female,0.6692558746945985),
+(national,0.5579454175239648),
+(role,0.5462814700275248),
+(male,0.5322350717632595),
+(country,0.508167857063754),
+(society,0.5053629576195474),
+(century,0.501971024301432),
+(part,0.47383031416176263)
 
+scala> q.printTopDocsForTerm(1)
+(Women's rights,653.1685626375332),
+(EGM: prevention of violence against women and girls,576.3520113249366),
+(Women in government,463.0139326475436),
+(Women in the military by country,391.09586810053673),
+(Matriarchy,370.33182882377906),
+(Gender equality,323.5208076565197),
+(Gender role,292.9221392904544),
+(Women and the environment,288.6259628518162),
+(Women in philosophy,274.0976261998152),
+(Women in medicine,255.237851479291)
 </pre>
 | <pre>
 scala> q printTopTermsForTerm 1
@@ -65,7 +109,29 @@ scala> q printTopDocsForTerm 1
 |-
 | 10 (media)
 | <pre>
+scala> q.printTopTermsForTerm(10)
+(media,1.0000000000000007),
+(education,0.4864358903410887),
+(influence,0.3999626001289078),
+(understand,0.3581606407511566),
+(study,0.35496449826077264),
+(information,0.35385846593741915),
+(new,0.35228545743780765),
+(develop,0.3428366340626883),
+(university,0.33913924049133165),
+(focus,0.33901490131410195)
 
+scala> q.printTopDocsForTerm(10)
+(Media literacy,514.9794491109543),
+(Media ecology,272.29715801015493),
+(Transparency of media ownership in Europe,271.1565001849506),
+(Media studies,238.62859803101847),
+(Uses and gratifications theory,191.25353254361133),
+(Comparing Media Systems,178.30243073594178),
+(Transparency of media ownership in Croatia,131.29481342547192),
+(New media studies,128.8642909745989),
+(Mediated cross-border communication,125.28691593316132),
+(Transformation processes (media systems),119.94559767497094)
 </pre>
 | <pre>
 scala> q printTopTermsForTerm 10
@@ -95,7 +161,29 @@ scala> q printTopDocsForTerm 10
 |-
 | 99 (war)
 | <pre>
+scala> q.printTopTermsForTerm(99)
+(war,1.0000000000000007),
+(force,0.5591718396688293),
+(states,0.43623656387281906),
+(begin,0.4129793535790252),
+(must,0.40356270310215125),
+(united,0.39605217076309923),
+(government,0.37356678086877737),
+(since,0.3567074361500777),
+(state,0.33316525864303026),
+(end,0.32993612589531895)
 
+scala> q.printTopDocsForTerm(99)
+(Just war theory,450.552049116473),
+(War on Terror,273.4002099995332),
+(Criticism of the War on Terror,179.8814067606853),
+(Women in the military by country,131.15196360269033),
+(Women in the military,108.4095187342525),
+(Women in the military in Europe,89.92866450405833),
+(Critical terrorism studies,89.08841267398353),
+(The Spitting Image,87.60554015800948),
+(Insurgency,79.71025068873313),
+(History of terrorism,71.68591135544862)
 </pre>
 | <pre>
 scala> q printTopTermsForTerm 99
@@ -125,7 +213,29 @@ scala> q printTopDocsForTerm 99
 |-
 | 125 (argue)
 | <pre>
+scala> q.printTopTermsForTerm(125)
+(argue,1.0000000000000007),
+(rather,0.7900940720679034),
+(view,0.7851182984814261),
+(thus,0.7633739464850076),
+(idea,0.7630133694494704),
+(even,0.7227270679970327),
+(consider,0.7118877590184248),
+(see,0.7076781377203083),
+(present,0.693766258041122),
+(believe,0.6844877450452469)
 
+scala> q.printTopDocsForTerm(125)
+(Human rights,40.64424588086248),
+(Conscience,36.27244357754087),
+(Women in philosophy,33.148002481572725),
+(Matriarchy,31.66247249986933),
+(Free will,30.20680087371683),
+(Queer theory,27.809148813709495),
+(Women's rights,27.461433754136337),
+(Philosophical progress,24.21686610080186),
+(Rhetoric,21.81036582199453),
+(Good and evil,20.632433582922612)
 </pre>
 | <pre>
 scala> q printTopTermsForTerm 125
@@ -155,7 +265,29 @@ scala> q printTopDocsForTerm 125
 |-
 | 225 (measure)
 | <pre>
+scala> q.printTopTermsForTerm(225)
+(measure,1.0000000000000004),
+(base,0.5189789770701825),
+(general,0.4921206420775355),
+(level,0.49172434202287457),
+(suggest,0.42483753170531363),
+(give,0.4243970816724771),
+(much,0.4024777964517492),
+(include,0.40227682431498324),
+(well,0.3913133314505213),
+(similar,0.3897068680610067)
 
+scala> q.printTopDocsForTerm(225)
+(Special measures for gender equality in the United Nations,110.04939464270173),
+(Happiness economics,100.31252150374088),
+(Empathy,65.21818983421699),
+(Cephalopod size,64.0295960470598),
+(Salsa music,63.33496846501742),
+(Quality of life,56.82315373881524),
+(Cluster analysis,52.83200295608757),
+(EGM: prevention of violence against women and girls,49.99277663144252),
+(Happiness,38.35950833056586),
+(Measures of guilt and shame,36.729077510483116)
 </pre>
 | <pre>
 scala> q printTopTermsForTerm 225
@@ -181,12 +313,33 @@ scala> q printTopDocsForTerm 225
 (Subjective well-being,47.27940101436491),
 (Special measures for gender equality in the United Nations,45.56032431138727),
 (Counter-terrorism,38.18192662231517)
-
 </pre>
 |-
 | 246 (art)
 | <pre>
+scala> q.printTopTermsForTerm(246)
+(art,1.0000000000000002),
+(work,0.5864481845081235),
+(century,0.42317210425218393),
+(create,0.40053805854711577),
+(history,0.37031160341568403), 
+(isbn,0.33740909460192414),
+(often,0.31856839417869803),
+(new,0.2999642179060579),
+(begin,0.2947803398014306),
+(write,0.2899431073895586)
 
+scala> q.printTopDocsForTerm(246)
+(Women artists,227.45309428247236),
+(Art and emotion,216.00916845918417),
+(Rhetoric,141.5218251913621),
+(Minimalism,103.68596385670013),
+(Women in photography,48.925759897900846),
+(Art music,41.17862170640292),
+(Music genre,35.50611352079762),
+(Women in architecture,33.11063115532708),
+(Media literacy,31.437237502521008),
+(Film studies,27.265404254194817)
 </pre>
 | <pre>
 scala> q printTopTermsForTerm 246
