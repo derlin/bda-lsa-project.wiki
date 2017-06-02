@@ -1,7 +1,7 @@
 {| class="wikitable"
 ! Term
-! Terms 250, K 100
-! Terms 3000, K 200
+! Parameters (#terms = 250, K 100)
+! Parameters (#terms = 3000, K 200)
 |-
 | ID:5
 Social
@@ -73,7 +73,7 @@ scala> q.printTopTermsForTerm(1)
 
 scala> q.printTopDocsForTerm(1)
 (Women's rights,653.17),
-(EGM: prevention of violence against women and girls,576.35),
+(EGM: prevention of violence against [...],576.35),
 (Women in government,463.013),
 (Women in the military by country,391.09),
 (Matriarchy,370.33),
@@ -91,14 +91,14 @@ scala> q printTopTermsForTerm 1
 (status,0.69), 
 (female,0.68), 
 (advancement,0.62), 
-(discrimination,0.6156705432943554), 
-(household,0.6105686159279919), 
-(custom,0.5980878508186361), 
-(reform,0.5878086284724051)
+(discrimination,0.62), 
+(household,0.61), 
+(custom,0.60), 
+(reform,0.59)
 
 scala> q printTopDocsForTerm 1
 (Women's rights,657.38), 
-(EGM: prevention of violence against women and girls,578.46), 
+(EGM: prevention of violence against [...],578.46), 
 (Women in government,464.19), 
 (Women in the military by country,398.73), 
 (Matriarchy,370.06), 
@@ -192,79 +192,79 @@ scala> q.printTopDocsForTerm(99)
 | <pre>
 scala> q printTopTermsForTerm 99
 (war,1.0), 
-(declare,0.6525626592699871), 
-(military,0.6142312821437097), 
-(enemy,0.6111688711255869), 
-(bush,0.6022168818648052), 
-(iraq,0.5958933281559254), 
-(force,0.5871793621024473), 
-(fight,0.5788657860020683), 
-(legitimate,0.5780431842642492), 
-(terror,0.5602984421107278)
+(declare,0.65), 
+(military,0.61), 
+(enemy,0.61), 
+(bush,0.60), 
+(iraq,0.60), 
+(force,0.59), 
+(fight,0.59), 
+(legitimate,0.59), 
+(terror,0.56)
 
 scala> q printTopDocsForTerm 99
-(Just war theory,402.0551761159728), 
-(War on Terror,291.0855572203089), 
-(Criticism of the War on Terror,168.37754156584452), 
-(Women in the military by country,133.5465697480795), 
-(The Spitting Image,113.54945912215628), 
-(Women in the military,107.93846539929889), 
-(Critical terrorism studies,96.4997634355129), 
-(Insurgency,96.17555029960354), 
-(Women in the military in Europe,93.87278213692765), 
-(Women in journalism,85.06869103245685)
+(Just war theory,402.06), 
+(War on Terror,291.09), 
+(Criticism of the War on Terror,168.38), 
+(Women in the military by country,133.55), 
+(The Spitting Image,113.55), 
+(Women in the military,107.94), 
+(Critical terrorism studies,96.50), 
+(Insurgency,96.18), 
+(Women in the military in Europe,93.87), 
+(Women in journalism,85.07)
 </pre>
 |-
 | ID:125
 Argue
 | <pre>
 scala> q.printTopTermsForTerm(125)
-(argue,1.0000000000000007),
-(rather,0.7900940720679034),
-(view,0.7851182984814261),
-(thus,0.7633739464850076),
-(idea,0.7630133694494704),
-(even,0.7227270679970327),
-(consider,0.7118877590184248),
-(see,0.7076781377203083),
-(present,0.693766258041122),
-(believe,0.6844877450452469)
+(argue,1.00),
+(rather,0.79),
+(view,0.79),
+(thus,0.76),
+(idea,0.76),
+(even,0.72),
+(consider,0.71),
+(see,0.70),
+(present,0.69),
+(believe,0.68)
 
 scala> q.printTopDocsForTerm(125)
-(Human rights,40.64424588086248),
-(Conscience,36.27244357754087),
-(Women in philosophy,33.148002481572725),
-(Matriarchy,31.66247249986933),
-(Free will,30.20680087371683),
-(Queer theory,27.809148813709495),
-(Women's rights,27.461433754136337),
-(Philosophical progress,24.21686610080186),
-(Rhetoric,21.81036582199453),
-(Good and evil,20.632433582922612)
+(Human rights,40.64),
+(Conscience,36.27),
+(Women in philosophy,33.14),
+(Matriarchy,31.66),
+(Free will,30.20),
+(Queer theory,27.80),
+(Women's rights,27.46),
+(Philosophical progress,24.25),
+(Rhetoric,21.81),
+(Good and evil,20.63)
 </pre>
 | <pre>
 scala> q printTopTermsForTerm 125
-(argue,0.9999999999999993), 
-(view,0.7473843064203429), 
-(idea,0.7425277916668933), 
-(rather,0.7308127588106825), 
-(thus,0.6886594597996266), 
-(consider,0.6856368748657826), 
-(mean,0.6705119326497763), 
-(see,0.6621860314802187), 
-(could,0.6572529584067572), 
-(example,0.6569903334862905)
+(argue,0.99), 
+(view,0.74), 
+(idea,0.74), 
+(rather,0.73), 
+(thus,0.68), 
+(consider,0.68), 
+(mean,0.67), 
+(see,0.66), 
+(could,0.65), 
+(example,0.65)
 
 scala> q printTopDocsForTerm 125
-(Human rights,41.7591115910095), 
-(Conscience,36.45999303912701), 
-(Queer theory,33.702031731395174), 
-(Women in philosophy,33.53194178213224), 
-(Free will,32.2466663016473), 
-(Matriarchy,29.57132377062989), 
-(Philosophical progress,26.9200445309141), 
-(Women's rights,26.0618955076296), 
-(Social alienation,25.77420279193861), 
+(Human rights,41.75), 
+(Conscience,36.45), 
+(Queer theory,33.70), 
+(Women in philosophy,33.53), 
+(Free will,32.24), 
+(Matriarchy,29.57), 
+(Philosophical progress,26.92), 
+(Women's rights,26.06), 
+(Social alienation,25.77), 
 (Rhetoric,24.489118110484608)
 </pre>
 |-
@@ -272,106 +272,106 @@ scala> q printTopDocsForTerm 125
 Measure
 | <pre>
 scala> q.printTopTermsForTerm(225)
-(measure,1.0000000000000004),
-(base,0.5189789770701825),
-(general,0.4921206420775355),
-(level,0.49172434202287457),
-(suggest,0.42483753170531363),
-(give,0.4243970816724771),
-(much,0.4024777964517492),
-(include,0.40227682431498324),
-(well,0.3913133314505213),
-(similar,0.3897068680610067)
+(measure,1.00),
+(base,0.51),
+(general,0.49),
+(level,0.49),
+(suggest,0.42),
+(give,0.42),
+(much,0.40),
+(include,0.40),
+(well,0.39),
+(similar,0.38)
 
 scala> q.printTopDocsForTerm(225)
-(Special measures for gender equality in the United Nations,110.04939464270173),
-(Happiness economics,100.31252150374088),
-(Empathy,65.21818983421699),
-(Cephalopod size,64.0295960470598),
-(Salsa music,63.33496846501742),
-(Quality of life,56.82315373881524),
-(Cluster analysis,52.83200295608757),
-(EGM: prevention of violence against women and girls,49.99277663144252),
-(Happiness,38.35950833056586),
-(Measures of guilt and shame,36.729077510483116)
+(Special measures for gender equality [...],110.04),
+(Happiness economics,100.31),
+(Empathy,65.21),
+(Cephalopod size,64.02),
+(Salsa music,63.33),
+(Quality of life,56.82),
+(Cluster analysis,52.83),
+(EGM: prevention of violence against [...],49.99),
+(Happiness,38.35),
+(Measures of guilt and shame,36.72)
 </pre>
 | <pre>
 scala> q printTopTermsForTerm 225
-(measure,1.0000000000000002), 
-(measurement,0.6416604794981136), 
-(index,0.6260502986864999), 
-(level,0.5850244724040882), 
-(related,0.535702847710402), 
-(leisure,0.5349937279532042), 
-(base,0.5144695253699004), 
-(average,0.5096216939191565), 
-(higher,0.5051516604005094), 
-(correlate,0.5004813184231802)
+(measure,1.00), 
+(measurement,0.64), 
+(index,0.62), 
+(level,0.58), 
+(related,0.53), 
+(leisure,0.53), 
+(base,0.51), 
+(average,0.50), 
+(higher,0.50), 
+(correlate,0.50)
 
 scala> q printTopDocsForTerm 225
-(Happiness economics,71.09128090154015),
-(Empathy,63.63239804663308),
-(Salsa music,63.477350413404466),
-(Cephalopod size,61.03033294491303),
-(Cluster analysis,53.121556093366436),
-(EGM: prevention of violence against women and girls,49.920311589798075),
-(Happiness,47.55078036251198),
-(Subjective well-being,47.27940101436491),
-(Special measures for gender equality in the United Nations,45.56032431138727),
-(Counter-terrorism,38.18192662231517)
+(Happiness economics,71.09),
+(Empathy,63.63),
+(Salsa music,63.47),
+(Cephalopod size,61.03),
+(Cluster analysis,53.12),
+(EGM: prevention of violence against [...],49.92),
+(Happiness,47.55),
+(Subjective well-being,47.27),
+(Special measures for gender equality [...],45.56),
+(Counter-terrorism,38.18)
 </pre>
 |-
 | ID:246
 Art
 | <pre>
 scala> q.printTopTermsForTerm(246)
-(art,1.0000000000000002),
-(work,0.5864481845081235),
-(century,0.42317210425218393),
-(create,0.40053805854711577),
-(history,0.37031160341568403), 
-(isbn,0.33740909460192414),
-(often,0.31856839417869803),
-(new,0.2999642179060579),
-(begin,0.2947803398014306),
-(write,0.2899431073895586)
+(art,1.00),
+(work,0.58),
+(century,0.42),
+(create,0.40),
+(history,0.37), 
+(isbn,0.33),
+(often,0.31),
+(new,0.29),
+(begin,0.29),
+(write,0.28)
 
 scala> q.printTopDocsForTerm(246)
-(Women artists,227.45309428247236),
-(Art and emotion,216.00916845918417),
-(Rhetoric,141.5218251913621),
-(Minimalism,103.68596385670013),
-(Women in photography,48.925759897900846),
-(Art music,41.17862170640292),
-(Music genre,35.50611352079762),
-(Women in architecture,33.11063115532708),
-(Media literacy,31.437237502521008),
-(Film studies,27.265404254194817)
+(Women artists,227.45),
+(Art and emotion,216.01),
+(Rhetoric,141.52),
+(Minimalism,103.68),
+(Women in photography,48.92),
+(Art music,41.17),
+(Music genre,35.50),
+(Women in architecture,33.11),
+(Media literacy,31.43),
+(Film studies,27.26)
 </pre>
 | <pre>
 scala> q printTopTermsForTerm 246
-(art,1.0000000000000007),
-(painting,0.8404587416073487),
-(museum,0.8387163433860115),
-(artist,0.7432636563012613),
-(maria,0.7394645949339964),
-(workshop,0.7010914982244215),
-(exhibition,0.6889560974952309),
-(academy,0.6861455984111808),
-(judith,0.6827530193861151),
-(renaissance,0.6710052626975147)
+(art,1.00),
+(painting,0.84),
+(museum,0.83),
+(artist,0.74),
+(maria,0.73),
+(workshop,0.70),
+(exhibition,0.68),
+(academy,0.68),
+(judith,0.68),
+(renaissance,0.67)
 
 scala> q printTopDocsForTerm 246
-(Women artists,266.3217068102062),
-(Rhetoric,138.84314693669006),
-(Art and emotion,120.05732937322163),
-(Minimalism,83.9558086717755),
-(Women in photography,42.20495946496302),
-(Suffering,36.7002315766722),
-(Women in architecture,34.44711598539587),
-(Media literacy,33.45660649808801),
-(Visual rhetoric,29.420242424857406),
-(Women Surrealists,24.996234935721873)
+(Women artists,266.32),
+(Rhetoric,138.84),
+(Art and emotion,120.05),
+(Minimalism,83.95),
+(Women in photography,42.20),
+(Suffering,36.70),
+(Women in architecture,34.44),
+(Media literacy,33.45),
+(Visual rhetoric,29.42),
+(Women Surrealists,24.99)
 </pre>
 |-
 | ID:250
