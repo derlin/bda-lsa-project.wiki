@@ -24,6 +24,8 @@ Since the LDAModel builds a topic distribution for each document of the corpus, 
 
 The formula would be:
 
+![cosine-similarity](http://i.imgur.com/64ly9WC.png)
+
     sim(i, j) = cos(vec_i, vec_j) = (vec_i * vec_j) / (norm(vec_i) x norm(vec_j))
 
 with `i`, `j` two documents and `vec_i`, `vec_j` vectors of topic distributions. 
