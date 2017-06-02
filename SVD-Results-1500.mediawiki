@@ -85,9 +85,9 @@ scala> q.printTopDocsForTerm(1)
 </pre>
 | <pre>
 scala> q printTopTermsForTerm 1
-(woman,1.00), 
-(women,0.84), 
-(man,0.70), 
+(woman,1.00),
+(women,0.84),
+(man,0.70),
 (status,0.69), 
 (female,0.68), 
 (advancement,0.62), 
