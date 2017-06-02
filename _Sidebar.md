@@ -12,6 +12,7 @@ Datasets and preprocessing
 
 Results (whole dataset)
 
+  - [Execution-times](Execution-times)
   - [SVD results](svd-results)
   - [LDA results](lda-results)
 
