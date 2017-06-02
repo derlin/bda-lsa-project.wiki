@@ -101,3 +101,76 @@ Top topics for term "Batman":
 
 
 ## Results with maxIter = 50
+
+#### The topics
+
+Again, we looked at the topics using `q.describeTopicsWithWords(5)`. The result is available in [`others/topics-1000-lda-maxIter50.csv`](../blob/master/other/topics-1000-lda-maxIter50.csv).
+
+The topics are different, but the conclusions are the same. Some of them make sense :
+
+    6, coast, coastal, continental, designate, inland
+    9, hip, hop, rap, rapper, mixtape
+    10, tank, german, nazi, hitler, resistance
+
+But some others don't even seem to share a common theme : 
+
+    3, phase, expect, gap, completion, pratt
+    8, thousand, friendship, olive, nationalism, pony
+    15, annual, nichols, domino, year, clover
+
+Here are some other stats : 
+
+    scala> model.logLikelihood
+    res6: Double = -1.8797753255155785E10 
+
+    scala> model.topicConcentration
+    res8: Double = 1.1
+
+    scala> model.logPrior
+    res10: Double = -129954.18344277807                                             
+
+    scala> model.docConcentration
+    res7: org.apache.spark.mllib.linalg.Vector = [1.05,1.05,1.05,1.05,...
+
+Some other queries : 
+
+Words related to topic 93 `market, stock, insurance, cash, investor`
+
+    6244216 - Bridle Insurance, 0.9999804797933601
+    4935496 - MS&AD Insurance Group, 0.9999804797933601
+    405715 - Etana Insurance, 0.9999739914188229
+    3433514 - Pseudoniphargus, 0.9999731303990821
+    2097985 - Jæger Dokk, 0.9999610420959162
+    3471437 - Asperton, 0.9999610420959162
+    3778496 - Dinghao Market, 0.9997881027115952
+    3773835 - Hailong Market, 0.9997881027115952
+    3534602 - Gudrun Stock, 0.999745845527948
+    3325840 - Beenham Stocks, 0.999745845527948
+
+Top topics for the term "mustard" (`q.topTopicsForTerm(data.termIds.indexOf("mustard")).map(e => e._2 + " : (" + topics(e._2) + ")" + " - " + e._1).mkString("\n")`) :
+
+    982 : (asia, asian, southeast, laos, lao) - 32504.288213833122
+    923 : (cook, eat, dish, sweet, cuisine) - 6478.6351545295765
+    299 : (animal, nature, wild, wildlife, sanctuary) - 0.6102807234657309
+    194 : (nuclear, accident, missile, weapon, viaduct) - 0.14984823165033154
+    552 : (strike, iraq, syria, syrian, rebel) - 0.10190013066249212
+    9 : (hip, hop, rap, rapper, mixtape) - 0.07677137684555978
+    351 : (location, restaurant, chain, fast, chef) - 0.05801084437788332
+    809 : (mars, crater, impact, volcano, dome) - 0.05350715625815306
+    216 : (chemical, reaction, compound, organic, oxygen) - 0.05313917415990251
+    22 : (islamic, palestine, destruction, iraq, baghdad) - 0.05250130133972568
+    701 : (food, crop, farming, sole, nicholson) - 0.03820582595433827
+
+Top topics for the term "window" (`q.topTopicsForTerm(data.termIds.indexOf("window")).map(e => e._2 + " : (" + topics(e._2) + ")" + " - " + e._1).mkString("\n")`) : 
+
+    88 : (house, window, arch, gable, storey) - 409327.6430767544
+    45 : (cemetery, church, burial, nave, chapel) - 82249.37952221054
+    896 : (front, generation, available, rear, manual) - 15570.393982462794
+    528 : (software, user, web, windows, microsoft) - 2007.5440479475542
+    725 : (side, wall, square, circle, interior) - 133.15149226414317
+    466 : (design, door, remove, timber, slide) - 23.41339646786743
+    937 : (glass, candy, nut, butter, bead) - 4.26710385452073
+    799 : (building, room, floor, historic, contribute) - 0.3192841216368202
+    29 : (dedicate, altar, baroque, feast, pilgrim) - 0.14530693638599756
+    651 : (architecture, heritage, architect, architectural, building) - 0.10753047449716888
+    837 : (light, camera, lens, laser, optical) - 0.10566305553882346
