@@ -15,6 +15,7 @@ Results (whole dataset)
   - [Execution-times](Execution-times)
   - [SVD results](svd-results)
   - [LDA results](lda-results)
+  - [LDA results with k=200](lda-results-with-k=200)
 
 Results (Wikidump 1500)
   - [SVD results](svd-results-1500)
