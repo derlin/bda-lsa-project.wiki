@@ -1,3 +1,8 @@
+We can see in this lengthy table a comparison of identical query but different model parameters.
+When looking at the data we can say that having a bigger dictionary have an enormous on the model accuracy.
+
+This is especially true when looking for generic queries (bottom of the table).
+
 {| class="wikitable"
 ! Term
 ! Parameters (#terms = 250, K 100)
