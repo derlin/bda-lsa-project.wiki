@@ -374,34 +374,245 @@ scala> q printTopDocsForTerm 246
 (Women Surrealists,24.99)
 </pre>
 |-
-| ID:250
-Desire
+| docTitle: 1
+Sorting network 
 | <pre>
-
+scala> q.printTopDocsForDoc(1)
+(Sorting network,1.00),
+(Value (ethics),0.78),
+(Value judgment,0.74),
+(Instrumental and intrinsic value,0.73),
+(Commensurability (ethics),0.69),
+(Commensurability (ethics),0.69),
+(Übermensch,0.66),
+(Taylor scraping flow,0.66),
+(Ressentiment (Scheler),0.61),
+(Infinity,0.59),
+(Expectancy-value theory,0.58)
 </pre>
 | <pre>
-scala> q printTopTermsForTerm 250
-(desire,1.0),
-(want,0.6291537561282069),
-(passion,0.5525776128598279),
-(sense,0.5337920328496416),
-(thing,0.5327497445668614),
-(affection,0.5132081943786125),
-(absence,0.49455918501717366),
-(mind,0.49061730874806886),
-(therefore,0.48811211738281246),
-(one,0.48788961186357926)
-
-scala> q printTopDocsForTerm 250
-(Relational dialectics,83.8808242906429),
-(Lust,79.44117304298368),
-(Free will,71.18887459076251),
-(Desire,62.268522101874034),
-(Good and evil,51.811621845414),
-(Curiosity,51.69312768568943),
-(Intentional stance,51.5470133452199),
-(Romance (love),45.08814354181035),
-(Anger,36.700761843890255),
-(Love,31.77210797683474)
+scala> q printTopDocsForDoc 1
+(Sorting network,1),
+(Eyeball network,0.94),
+(Weighted correlation network analysis,0.9),
+(Social network,0.89),
+(Processing delay,0.86),
+(Queuing delay,0.81),
+(Co-occurrence networks,0.77),
+(Social objects,0.69),
+(Underground tunnel network,0.54),
+(Dunst (performance group),0.5)
+</pre>
+|-
+| docTitle: 4
+Tyranny of numbers 
+| <pre>
+scala> q.printTopDocsForDoc(4)
+(Tyranny of numbers,1.00),
+(Computer engineering,0.76),
+(J. Halcombe Laning,0.74),
+(Processor design,0.71),
+(Outline of computer engineering,0.69),
+(Armando Stettner,0.68),
+(Computer science,0.68),
+(Chamber of Computer Engineers of Turkey,0.65),
+(Informatics engineering,0.63),
+(Reflected-wave switching,0.63)
+</pre>
+| <pre>
+scala> q printTopDocsForDoc 4
+(Tyranny of numbers,1),
+(Processor design,0.68),
+(George M. Galambos,0.67),
+(Computer engineering,0.67),
+(J. Halcombe Laning,0.66),
+(Computer science,0.64),
+(Industrial data processing,0.63),
+(Test vector,0.61),
+(Outline of computer engineering,0.61),
+(Rice University Electrical and Computer Engineering,0.61)
+</pre>
+|-
+| docTitle: 4468
+Gender identity
+| <pre>
+scala> q.printTopDocsForDoc(4471)
+(Gender identity,1.00),
+(Gender variance,0.91),
+(Transgender,0.89),
+(Gender policing,0.89),
+(Gender binary,0.87),
+(Dysphoria,0.86),
+(Third gender,0.86),
+(Gender studies,0.85),
+(Discrimination against non-binary gender persons,0.84),
+(Heteronormativity,0.82)
+</pre>
+| <pre>
+scala> q printTopDocsForDoc 4468
+(Gender identity,1),
+(Gender variance,0.96),
+(Gender binary,0.95),
+(Gender systems,0.93),
+(Gender polarization,0.92),
+(Sex and gender distinction,0.91),
+(Third gender,0.91),
+(Gender-blind,0.89),
+(Gender sensitization,0.87),
+(Gender Park,0.87)
+</pre>
+|-
+| docTitle: 3847 | 3850
+Data Mining ...
+| <pre>
+scala> q.printTopDocsForDoc(3850)
+(Data Mining and Knowledge Discovery,1.00),
+(Domain driven data mining,0.98),
+(Data stream mining,0.89),
+(Software mining,0.83),
+(Data mining,0.81),
+(Alpha strike (engineering),0.77),
+(Structure mining,0.75),
+(Web mining,0.73),
+(Instance selection,0.73),
+(Uncertain data,0.72)
+</pre>
+| <pre>
+scala> q printTopDocsForDoc 3847
+(Data Mining and Knowledge Discovery,1),
+(Agent mining,0.98),
+(Domain driven data mining,0.98),
+(Data mining,0.97),
+(SIGKDD,0.97),
+(Structure mining,0.95),
+(Web mining,0.94),
+(Data stream mining,0.94),
+(Bibliomining,0.94),
+(K-optimal pattern discovery,0.91)
+</pre>
+|-
+| docTitle: 3166
+Shooting ranges in Switzerland
+| <pre>
+scala> q.printTopDocsForDoc(3166)
+(Shooting ranges in Switzerland,1.00),
+(Supererogation,0.57),
+(Obligation,0.57),
+(Miller's law,0.50),
+(Adoration,0.45),
+(Gun laws in Switzerland,0.43),
+(Internet Privacy Act,0.43),
+(Righteousness,0.42),
+(Principled Distance,0.41),
+(Principled Distance,0.41),
+(Headlight flashing,0.41)
+</pre>
+| <pre>
+scala> q printTopDocsForDoc 3166
+(Shooting ranges in Switzerland,1),
+(Gun laws in Switzerland,0.92),
+(Schweizerischer Schützenverein,0.88),
+(Röstigraben,0.78),
+(Homelessness in Switzerland,0.77),
+(Swiss people,0.77),
+(Eidgenossenschaft,0.76),
+(Betty Bossi,0.76),
+(Religion in Switzerland,0.76),
+(Demographics of Switzerland,0.75)
+</pre>
+|-
+| query: 
+war
+woman
+communication
+| <pre>
+scala> q.printTopDocsForTermQuery(List("war", "woman", "communication"))
+(Development communication,1482.82),
+(Women's rights,1197.99),
+(Just war theory,1049.92),
+(EGM: prevention ...,997.93),
+(Women in the ...,985.56),
+(Women in government,786.34),
+(Interpersonal communication,731.81),
+(Women in the ...,682.36),
+(Matriarchy,669.44),
+(War on Terror,641.82)
+</pre>
+| <pre>
+scala> q printTopDocsForTermQuery(List("war","woman","communication"))
+(Development communication,1490.43),
+(Women's rights,1216.45),
+(Women in the military by country,1004.25),
+(EGM: prevention of violence against women and girls,999.62),
+(Just war theory,934.74),
+(Women in government,787.77),
+(Interpersonal communication,758.96),
+(War on Terror,686.54),
+(Women in the military,674.3),
+(Matriarchy,667.65)
+</pre>
+|-
+| query: 
+war
+men
+communication
+| <pre>
+scala> q.printTopDocsForTermQuery(List("war","man","communication"))
+(Development communication,1386.19),
+(Just war theory,1058.64),
+(Interpersonal communication,727.13),
+(War on Terror,645.88),
+(Health communication,439.67),
+(Criticism of the War on Terror,428.39),
+(Organizational communication,380.08),
+(History of communication studies,377.18),
+(Intercultural communication,373.59),
+(Women in the military by country,372.27)
+</pre>
+| <pre>
+scala> q printTopDocsForTermQuery(List("war", "man", "communication"))
+(Development communication,1396.56),
+(Just war theory,950.63),
+(Interpersonal communication,750.01),
+(War on Terror,688.02),
+(Health communication,452.31),
+(Criticism of the War on Terror,395.14),
+(Women in the military by country,374.97),
+(Organizational communication,364.83),
+(Models of communication,363.12),
+(Intercultural communication,360.21)
+</pre>
+|-
+| query: 
+feel
+subject
+reasearch
+moral
+| <pre>
+scala> q.printTopDocsForTermQuery(List("feel", "subject", "research", "moral"));
+(Conscience,543),
+(Disgust,298.83),
+(Empathy,278.58),
+(Moral responsibility,259.4),
+(Moral universe,251.51),
+(Free
+will,236.37),
+(Good and evil,218.1),
+(Eudaimonia,165.44),
+(Satanic ritual abuse,144.73),
+(Critical terrorism studies,134.51)
+</pre>
+| <pre>
+scala> q printTopDocsForTermQuery(List("feel", "subject", "research", "moral"));
+(Conscience,529.14),
+(Disgust,297.61),
+(Empathy,295.73),
+(Free will,255.95),
+(Good and evil,236.42),
+(Eudaimonia,181.5),
+(Informed consent,148.49),
+(Cognitive dissonance,141.24),
+(Anger,136.38),
+(Development communication,131.35)
 </pre>
 |}
