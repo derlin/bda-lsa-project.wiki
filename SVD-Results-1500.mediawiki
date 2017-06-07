@@ -526,7 +526,8 @@ war
 woman
 communication
 | <pre>
-scala> q.printTopDocsForTermQuery(List("war", "woman", "communication"))
+scala> q.printTopDocsForTermQuery(
+List("war", "woman", "communication"))
 (Development communication,1482.82),
 (Women's rights,1197.99),
 (Just war theory,1049.92),
@@ -539,7 +540,8 @@ scala> q.printTopDocsForTermQuery(List("war", "woman", "communication"))
 (War on Terror,641.82)
 </pre>
 | <pre>
-scala> q printTopDocsForTermQuery(List("war","woman","communication"))
+scala> q printTopDocsForTermQuery(
+List("war","woman","communication"))
 (Development communication,1490.43),
 (Women's rights,1216.45),
 (Women in the military by country,1004.25),
@@ -557,7 +559,8 @@ war
 men
 communication
 | <pre>
-scala> q.printTopDocsForTermQuery(List("war","man","communication"))
+scala> q.printTopDocsForTermQuery(
+List("war","man","communication"))
 (Development communication,1386.19),
 (Just war theory,1058.64),
 (Interpersonal communication,727.13),
@@ -570,7 +573,8 @@ scala> q.printTopDocsForTermQuery(List("war","man","communication"))
 (Women in the military by country,372.27)
 </pre>
 | <pre>
-scala> q printTopDocsForTermQuery(List("war", "man", "communication"))
+scala> q printTopDocsForTermQuery(
+List("war", "man", "communication"))
 (Development communication,1396.56),
 (Just war theory,950.63),
 (Interpersonal communication,750.01),
@@ -589,7 +593,8 @@ subject
 reasearch
 moral
 | <pre>
-scala> q.printTopDocsForTermQuery(List("feel", "subject", "research", "moral"));
+scala> q.printTopDocsForTermQuery(
+List("feel", "subject", "research", "moral"));
 (Conscience,543),
 (Disgust,298.83),
 (Empathy,278.58),
@@ -603,7 +608,8 @@ will,236.37),
 (Critical terrorism studies,134.51)
 </pre>
 | <pre>
-scala> q printTopDocsForTermQuery(List("feel", "subject", "research", "moral"));
+scala> q printTopDocsForTermQuery(
+List("feel", "subject", "research", "moral"));
 (Conscience,529.14),
 (Disgust,297.61),
 (Empathy,295.73),
