@@ -14,9 +14,9 @@ Results (whole dataset)
 
   - [Execution-times](Execution-times)
   - [SVD results](svd-results)
-  - [LDA results (mllib)](lda-results-(mllib))
-  - [LDA results with k=200 (mllib)](mlliblda-results-with-k=200-(mllib))
-  - [LDA results with k=200 (ml)](mllda-results-with-k=200-(mllib))
+  - [LDA results (mllib)](lda-results-(mllib)])
+  - [LDA results with k=200 (mllib)](lda-results-with-k=200-(mllib))
+  - [LDA results with k=200 (ml)](mllda-results-with-k=200-(ml))
 
 Results (Wikidump 1500)
   - [SVD results](svd-results-1500)
