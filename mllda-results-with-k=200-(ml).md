@@ -120,3 +120,43 @@ Here, results are more coherent. We also see that many topics concern computer s
 
 top documents for topic `189, game, player, release, character, version`:
 
+    q.topDocumentsForTopic(189).map(t => s"${t._1}, ${t._2}, ${t._3}").mkString("\n")
+
+    3451369, Compilations in the Sonic series, 0.7610340780211949
+    186130, Mario Kart, 0.7587034745204893
+    375083, Super Mario All-Stars, 0.7218754819962181
+    6214148, Rayman Legends, 0.7157825809789193
+    249728, Super Mario Kart, 0.6978293334818717
+    22065, Mario Bros., 0.6960735103435863
+    1720079, Mario Kart DS, 0.6951581306576075
+    836057, Sonic Jam, 0.6947413966595805
+    3700711, Super Smash Bros. (video game), 0.6933008644887617
+    1020154, Game Critics Awards, 0.6929297296283337
+    70802, Dr. Mario, 0.6798284852826327
+    5344938, New Super Mario Bros. U, 0.6786167433608842
+    1187574, Bionicle Heroes, 0.6785534780085812
+    1186672, Sonic the Hedgehog, 0.6776289337360315
+    375596, Super Mario Land, 0.6751746448768772
+    143031, Super Smash Bros. Melee, 0.6749174713458214
+
+We can see that Mario and Sonic are very stereotypical of the video games topic.
+
+
+top topics for document 189, "Name Your Adventure"  (it took 57 minutes !!!):
+
+    q.topTopicsForDocument(189).map(t => s"${t._1}, ${topics(t._1)}, ${t._2}").mkString("\n")
+
+    73, episode, series, character, voice, show, 0.11639690256946846
+    189, game, player, release, character, version, 0.0797946331436864
+    16, harris, cooper, ted, chuck, ruth, 0.065051452469731
+    167, channel, station, radio, broadcast, show, 0.05492641631362996
+    61, role, star, dance, actor, play, 0.04012115725881391
+    162, say, get, tell, want, would, 0.03227785442793559
+
+It is correctly categorised as a tv show.
+
+## Conclusion
+
+The ml package is pretty amazing as well. Apart from the first use of `transformed` (which is cached afterwards), the queries are very quick and the results with a `k=200` are good. 
+
+We don't get exactly the same results as with mllib, but it is difficult to decide which model is the best. Both yield interesting and usable results.
