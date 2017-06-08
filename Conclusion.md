@@ -28,6 +28,6 @@ But both gave us interesting and fitting results.
 
 # Perspectives
 
-About Pre-processing : Even after lemmatization etc, we still find words like "new" that could be considered stopwords. Maybe change the vocab size (we took 20'000) but mabye a higher or smaller number could lead to more interesting results. 
+About Pre-processing : Even after lemmatization etc, we still find words like "new" that could be considered stopwords. Maybe change the vocab size (we took 20'000) but mabye a higher or smaller number could lead to more interesting results. Also, HashingTF may be useful.
 
 Model **tuning** is super important for SDA. **alpha** and **beta** are important parameters, and also **k**. We could have tried more different values to see the impoact on the result but were still quite happy with the default values. 
