@@ -164,6 +164,19 @@ top topics for document 189, "Name Your Adventure"  (it took 57 minutes !!!):
 
 It is correctly categorised as a tv show.
 
+One more for the road, top topics for document 30, "braindead (film)":
+
+    8, kill, death, find, escape, dead, 0.17217683835149714
+    190, film, award, best, festival, director, 0.1349148434032038
+    189, game, player, release, character, version, 0.07281994326787491
+    123, real, argentina, peru, argentine, copa, 0.055911406036352654
+    183, russian, soviet, russia, moscow, ukraine, 0.0369994461127318
+    93, claim, action, case, robot, copyright, 0.0293998890768176
+    30, bill, frank, scott, jackson, wilson, 0.026259990700183054
+    107, new, zealand, pool, auckland, wellington, 0.02085614757465879
+    139, york, new, prison, gang, kennedy, 0.01960439098538654
+    130, magic, sky, fantasy, fiction, monster, 0.018513839520272735
+
 ## Conclusion
 
 The ml package is pretty amazing as well. Apart from the first use of `transformed` (which is cached afterwards), the queries are very quick and the results with a `k=200` are good. 
