@@ -7,19 +7,11 @@ _Parameters_:
 - number of documents: 4'703'192
 - vocabulary size: 20'000
 - number of topics: k = 200
-- maxIter = 50
+- maxIter = ~~10~~, 50, 80 !
 
+## MaxIters
 
-It took __TODO__ to execute (against about _2h15_ with mllib).
-
-
-## Results
-
-#### The topics
-
----------------
-
-_Note_: in a first run, we made a mistake and ran it with maximum 10 iterations. The results where really bad :(. Here is an extract of the topics found:
+In a first run, we made a mistake and ran it with maximum 10 iterations. It was very quick (about 1h), but the results where really bad :(. Here is an extract of the topics found:
 
     0, new, also, school, use, first
     1, new, school, also, use, first
@@ -46,6 +38,34 @@ _Note_: in a first run, we made a mistake and ran it with maximum 10 iterations.
     22, new, also, use, school, first
     23, new, also...
 
-As we can see, it is not that useful !
+We then rerun it, this time with `maxIter=80`. It took _2h13_ to finish.
 
----------------------
+
+
+## Results
+
+#### The topics with maxIters 80
+
+With 80 iterations, the results seem interesting. Indeed, most of them make sense:
+
+
+    0, animal, bird, wild, male, egg
+    1, dance, earth, universe, ballet, robot
+    2, street, store, avenue, shop, location
+    3, smith, martin, page, wilson, allen
+    4, theatre, festival, opera, perform, performance
+    5, theory, idea, concept, philosophy, argue
+    6, manchester, birmingham, cap, yorkshire, leeds
+    7, god, spirit, religion, soul, buddhist
+    8, london, england, royal, memorial, cemetery
+    9, book, isbn, novel, write, story
+    10, brazil, brazilian, metropolitan, designer, barbara
+    11, engine, arm, use, design, type
+    12, space, sun, edge, star, graph
+    13, experience, suggest, human, finnish, relationship
+    14, edition, volume, print, copy, manuscript
+    15, york, new, columbia, frank, miller
+
+The whole list is available in [`other/topics-200-mllda-maxIter80.csv`](../blob/master/other/topics-200-mllda-maxIter80.csv).
+
+Unfortunately, we didn't have the time to reimplement our query engine to fit the ml model, so we cannot show other results than the topics.
