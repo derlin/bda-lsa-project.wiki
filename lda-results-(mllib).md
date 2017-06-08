@@ -7,6 +7,7 @@
     + [Random queries](#random-queries)
 - [Results with maxIter = 50](#results-with-maxiter---50)
     + [The topics](#the-topics-1)
+    + [Random queries](#random-queries-1)
 
 ## Creating the model
 
@@ -141,6 +142,8 @@ Here are some other stats :
 
     scala> model.docConcentration
     res7: org.apache.spark.mllib.linalg.Vector = [1.05,1.05,1.05,1.05,...
+
+#### Random queries 
 
 Some other queries : 
 
