@@ -38,4 +38,4 @@ The `DocTermMatrixWriter` processed an RDD of textfiles already computed using `
 | DocTermMatrixWriter -- numTerms = 20'000 | 8     | 3h08      |
 | SVD                                      | 2511  | 48 min    |
 | mllib.LDA -- maxIter=20/maxIter=50       | 31/61 | 2h14/5h00 |
-| ml.LDA -- maxIter=50                     | ?     | ?         |
+| ml.LDA -- maxIter=50                     | ?     | 1h27      |
