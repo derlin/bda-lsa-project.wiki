@@ -65,14 +65,3 @@ Now that we found an a-priori adequate size of vocabulary size, we can run `DocT
         spark-submit --class bda.lsa.preprocessing.DocTermMatrixWriter \
                 target/scala-2.11/bda-project-lsa-assembly-1.0.jar  \
                 3000
-
-# LSA
-
-Running SVD or LDA requires to specify at least the number of topics `k` to infere. Finding a good value is difficult.  Since our dataset is small (1520 articles), more than 100 topics seems inadequate.
-
-To find out the best `k`, we tried different values with SVD and compared the top results.
-
-### SVD with k = 100
-
-
-
