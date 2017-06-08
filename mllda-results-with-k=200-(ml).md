@@ -9,6 +9,10 @@ _Parameters_:
 - number of topics: k = 200
 - maxIter = ~~10~~, 50, 80 !
 
+With 50 iterations, it took _1h27_ with ml and more than _5h_ with mllib.
+
+__==> ml is much faster than its old counterpart !!__ 
+
 ## MaxIters
 
 In a first run, we made a mistake and ran it with maximum 10 iterations. It was very quick (about 1h), but the results where really bad :(. Here is an extract of the topics found:
@@ -38,9 +42,7 @@ In a first run, we made a mistake and ran it with maximum 10 iterations. It was 
     22, new, also, use, school, first
     23, new, also...
 
-We then rerun it, this time with `maxIter=80`. It took _2h13_ to finish.
-
-
+We then rerun it, this time with `maxIter=80` (it took _2h13_ to finish) and with `maxIter=50` (it took _1h27_). 
 
 ## Results
 
@@ -68,4 +70,24 @@ With 80 iterations, the results seem interesting. Indeed, most of them make sens
 
 The whole list is available in [`other/topics-200-mllda-maxIter80.csv`](../blob/master/other/topics-200-mllda-maxIter80.csv).
 
-Unfortunately, we didn't have the time to reimplement our query engine to fit the ml model, so we cannot show other results than the topics.
+#### The topics with maxIters 50
+
+At first sight, the topics don't seem to match the ones found with mllib and the same parameters. Giving them a closer look, some topics might seem really close:
+
+"software": 
+
+    mllib: 91, datum, software, user, code, use
+    ml:    36, user, online, web, software, internet
+
+"music": 
+
+    mllib: 94,  music, producer, top, song, hot
+    mllib: 157, music, guitar, vocal, bass, piano
+    ml:    76,  music, orchestra, opera, piano, jazz
+    ml:    124, album, song, release, chart, music
+
+In all those examples, the ml topics seem better at describing the underlying topic with words.
+
+The whole list is available in [`other/topics-200-mllda-maxIter50.csv`](../blob/master/other/topics-200-mllda-maxIter50.csv).
+
+
