@@ -15,7 +15,7 @@ It took _2h12_ to execute (against more than _5h_ with `k=1'000`).
 
 #### The topics
 
-All the topics, described with 5 terms, is available in csv format in [`other/topics-200-lda-maxIter50.csv`](/derlin/bda-lsa-project/blob/master/other/topics-200-lda-maxIter20.csv).
+All the topics, described with 5 terms, is available in csv format in [`other/topics-200-lda-maxIter50.csv`](/derlin/bda-lsa-project/blob/master/other/topics-200-lda-maxIter50.csv).
 
 At first sight, most of them make perfect sense.
 
