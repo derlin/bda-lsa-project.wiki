@@ -90,4 +90,33 @@ In all those examples, the ml topics seem better at describing the underlying to
 
 The whole list is available in [`other/topics-200-mllda-maxIter50.csv`](../blob/master/other/topics-200-mllda-maxIter50.csv).
 
+#### Some queries
+
+As with mllib, let's get the top topics for term "batman": 
+
+    159 - network, launch, service, mobile, limited, 286735.949804223
+    115 - vol, row, comics, marvel, comic, 4410.9926879093655
+    73 - episode, series, character, voice, show, 0.17015225638865533
+    8 - kill, death, find, escape, dead, 0.11629134029379477
+
+Here, results are strange. The most pertinent topic is related to computer and technologies, while the "superhero" topic comes second... This is worse than the mllib result !
+
+top topics for term "computer":
+
+    151, card, scout, memory, computer, device, 302303.8753921035
+    72, system, information, datum, access, tool, 244062.2388044791
+    47, college, university, science, engineering, student, 165123.57174622754
+    36, user, online, web, software, internet, 158034.63035305514
+    166, space, set, element, ring, function, 13466.06624337648
+    189, game, player, release, character, version, 11495.376558072285
+    46, school, student, education, grade, teacher, 8989.334098034138
+    13, signal, edge, frequency, use, graph, 8467.577648244318
+    74, reference, source, object, google, traditional, 1041.674809011646
+    58, earth, moon, mass, space, planet, 141.7113848250631
+    93, claim, action, case, robot, copyright, 52.013918326916766
+    96, program, child, education, basic, skill, 3.1691860441246806
+
+Here, results are more coherent. We also see that many topics concern computer science and technologies. 
+
+top documents for topic `189, game, player, release, character, version`:
 
