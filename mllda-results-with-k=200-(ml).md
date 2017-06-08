@@ -1,3 +1,12 @@
+- [Creating the model](#creating-the-model)
+- [MaxIters](#maxiters)
+- [Results](#results)
+    + [The topics with maxIters 80](#the-topics-with-maxiters-80)
+    + [The topics with maxIters 50](#the-topics-with-maxiters-50)
+    + [Some queries](#some-queries)
+- [Conclusion](#conclusion)
+
+
 ## Creating the model
 
 We used the whole wikipedia dataset (57.5 GB, see [datasets](datasets)). The model creation and parameters are the same as described [here](lda-results-with-k=200-(mllib)), except that this time, _we used ml instead of mllib_. In summary:
